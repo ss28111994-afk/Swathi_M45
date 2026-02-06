@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-05T08:16:06 IST" name="Default suite" finished-at="2026-02-05T08:16:06 IST" duration-ms="289">
+    <groups>
+      <group name="regression">
+        <method signature="DemoTest1.VegTest()[pri:0, instance:Practice.DemoTest1@2289aca5]" name="VegTest" class="Practice.DemoTest1"/>
+      </group> <!-- regression -->
+      <group name="smoke">
+        <method signature="DemoTest.FruitTest()[pri:0, instance:Practice.DemoTest@5ac86ba5]" name="FruitTest" class="Practice.DemoTest"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2026-02-05T08:16:06 IST" name="Default test" finished-at="2026-02-05T08:16:06 IST" duration-ms="289">
+      <class name="Practice.DemoTest1">
+        <test-method signature="VegTest()[pri:0, instance:Practice.DemoTest1@2289aca5]" started-at="2026-02-05T08:16:06 IST" name="VegTest" finished-at="2026-02-05T08:16:06 IST" duration-ms="48" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VegTest -->
+      </class> <!-- Practice.DemoTest1 -->
+      <class name="Practice.DemoTest">
+        <test-method signature="FruitTest()[pri:0, instance:Practice.DemoTest@5ac86ba5]" started-at="2026-02-05T08:16:06 IST" name="FruitTest" finished-at="2026-02-05T08:16:06 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- FruitTest -->
+      </class> <!-- Practice.DemoTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

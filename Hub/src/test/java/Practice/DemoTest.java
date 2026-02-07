@@ -1,5 +1,6 @@
 package Practice;
 
+import org.testng.Reporter;
 import org.testng.annotations.Test;
 
 public class DemoTest 
@@ -7,6 +8,7 @@ public class DemoTest
 	@Test (groups= "smoke")
 	public void FruitTest()
 	{
-		System.out.println("Apple");
+		Reporter.log("Apple", true);
+		
 	}
 }
